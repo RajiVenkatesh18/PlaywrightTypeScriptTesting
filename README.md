@@ -97,3 +97,4 @@ The login step runs automatically before the tests.
 
 - The login in `testData.ts` is a [public demo account](https://github.com/testsmith-io/practice-software-testing#readme) published by the site's authors. No private credentials are used.
 - The tests run against a shared public site, so an outage or a change to its data can affect results.
+- The full suite runs locally, because the demo site shows a captcha to GitHub's servers. The GitHub Action only checks that the test files load.
