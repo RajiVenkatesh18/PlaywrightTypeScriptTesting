@@ -60,8 +60,8 @@ You need [Node.js](https://nodejs.org) (a current LTS version) and Git.
 1. Clone the repository and install the dependencies:
 
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone <https://github.com/RajiVenkatesh18/PlaywrightTypeScriptTesting.git>
+   cd <PlaywrightTypescriptTesting>
    npm install
    npx playwright install chromium
    ```
