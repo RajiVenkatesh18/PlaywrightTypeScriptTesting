@@ -1,8 +1,8 @@
 export const login = {
-//     email : 'customer3@practicesoftwaretesting.com',
-//     password: 'pass123'
-       email : 'customer2@practicesoftwaretesting.com',
-       password : 'welcome01'
+    email : 'customer3@practicesoftwaretesting.com',
+    password: 'pass123'
+      //  email : 'customer2@practicesoftwaretesting.com',
+      //  password : 'welcome01'
 }
 
 export const title = {
